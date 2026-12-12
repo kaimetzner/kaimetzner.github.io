@@ -61,7 +61,7 @@ em,time{display:block}
 #history summary{font-weight:bold;margin:0;padding-right:30px}
 #history p{margin-top:16px}
 footer h2{margin-bottom:22px}
-.email{font-size:clamp(1.4rem,3vw,2rem);color:var(--mint)}
+.email{font-size:inherit;color:var(--mint)}
 .end{border-top:1px solid #324153;padding-top:24px;margin-top:52px;gap:30px;color:#b0c2d4}
 .end span{margin-right:auto}
 @media(max-width:980px){
@@ -92,6 +92,8 @@ h1{font-size:clamp(3rem,6vw,5.4rem);margin:15px 0}
 aside{padding:24px;border-radius:10px;background:#edf7f7}
 aside a{display:inline-block;margin-top:16px;color:var(--teal);font-weight:bold;text-decoration:underline}
 #awards{scroll-margin-top:16px}
+#prizes>div{margin-top:16px;font-size:1.05rem}
+#history #prizes p{margin-top:0}
 #prizes strong{display:block;color:var(--ink)}
 #history summary:hover{color:var(--teal)}
 .topics details:not([open]){height:100%}
