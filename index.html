@@ -33,18 +33,46 @@
 <section id="research" class="wrap block">
 <h2>Research</h2>
 <div class="topics">
-<details><summary><svg viewBox="0 0 48 48"><path d="M3 8h42M10 8l14 16L38 8M24 2v37M3 29q10-8 20-2t22-2M3 36q10-8 20-2t22-2M3 43q10-8 20-2t22-2"/></svg><strong>Optical coherence tomography</strong>How can we see structures beneath the surface of tissue using light?</summary>
-<p>Optical coherence tomography (OCT) measures light scattered back from different depths in tissue. By scanning across a sample, I build a 3-D image of its microscopic structure.</p><p>I also use changes in the phase of the OCT signal to track tiny displacements as tissue deforms. This links the structures in an image to their mechanical behaviour.</p></details>
-<details><summary><svg viewBox="0 0 48 48"><path d="m3 26 21 10 21-10M3 33l21 10 21-10M17 13 3 19l21 10 21-10-14-6M24 3v17M16 3l8 17 8-17"/><ellipse cx="24" cy="20" rx="6" ry="2"/></svg><strong>Optical coherence elastography</strong>How can we measure stiffness in tissue structures smaller than a millimetre?</summary>
-<p>I use optical coherence tomography to track tiny movements as tissue is compressed. A soft sensing layer measures the stress at the surface. Combining this with local strain lets us map stiffness in 3-D.</p><p>My work on friction led to a sensor integrated into the imaging window, making measurements easier to perform without lubrication.</p></details>
-<details><summary><svg viewBox="0 0 48 48"><path d="M5 5v37h38M10 37Q33 34 40 5M10 37l30-17" /><circle cx="30" cy="24" r="3" fill="white"/></svg><strong>Nonlinear tissue mechanics</strong>What can we learn from the way tissue stiffens as it is compressed?</summary>
-<p>Two regions of tissue can start with similar stiffness and respond differently under load. I map both the initial Young’s modulus and how rapidly stiffness changes during compression.</p><p>In mouse liver, we found that lipid-rich regions could be relatively soft at first and stiffen rapidly as compression increased.</p></details>
-<details><summary><svg viewBox="0 0 48 48"><path d="m4 14 20-10 20 10v20L24 44 4 34zM4 14l20 10 20-10M24 24v20M4 24l20 10 20-10M14 19v20M34 19v20M14 9l20 10M34 9 14 19"/></svg><strong>Multiparametric imaging</strong>How does tissue respond over time and in different directions?</summary>
-<p>I’m developing methods to measure how tissue relaxes under sustained compression, how much it changes volume and how its response depends on direction.</p><p>I combine mechanical testing, finite element modelling and optical imaging to investigate which properties can distinguish tissue types in surgical specimens and engineered tissues.</p></details>
-<details><summary><svg viewBox="0 0 48 48"><path d="M4 6q20 12 40 0v36H4zM4 18q20 9 40 0M4 30q20 5 40 0M14 10q5 15 0 32M24 12v30M34 10q-5 15 0 32"/></svg><strong>Numerical methods</strong>How do friction and loading conditions affect the stiffness we measure?</summary>
-<p>I use finite element models to simulate how tissue and a stress sensor deform together during compression. In a simulation I can vary the friction at a contact surface while keeping the material properties fixed.</p><p>I compare these predictions with optical images and independent mechanical tests to identify where the measurement itself can introduce contrast. I also fit nonlinear material models to measurements at different loads to map how tissue stiffens.</p></details>
-<details><summary><svg viewBox="0 0 48 48"><path d="M5 5h38M5 43h38M10 5v38M38 5v38M24 5v10M15 15h18M15 34h18M18 18h12q5 7 0 13H18q-5-6 0-13Z"/></svg><strong>Mechanical testing</strong>How does tissue respond when we hold a force or deformation constant?</summary>
-<p>I develop and use mechanical testing devices to characterise the elastic, nonlinear elastic and viscoelastic properties of tissues, biomaterials and tissue-mimicking phantoms.</p><p>Uniaxial compression tests show how stiffness changes with deformation. Stress relaxation and creep tests reveal how the response evolves over time. Rheology complements these measurements by probing how materials deform and flow under shear.</p><p>I use these measurements to test material models and independently validate optical imaging methods.</p></details>
+<details>
+<summary><svg viewBox="0 0 48 48"><path d="m4 14 20-10 20 10v20L24 44 4 34zM4 14l20 10 20-10M24 24v20M4 24l20 10 20-10M14 19v20M34 19v20M14 9l20 10M34 9 14 19"/></svg><strong>Quantitative biomedical imaging</strong>I develop optical imaging methods to map tissue structure and mechanical properties in 3-D on the micro-scale.</summary>
+<p>My research combines optical coherence tomography (OCT) with optical coherence elastography (OCE) to relate tissue microstructure to local mechanical behaviour. My colleagues and I developed a method to map Young’s modulus and nonlinear elasticity throughout a tissue volume.</p>
+<p>I am now investigating how to extend these measurements to viscoelasticity, compressibility and anisotropy. My aim is to identify combinations of mechanical properties that distinguish tissue types and reveal changes associated with disease.</p>
+</details>
+<details>
+<summary><svg viewBox="0 0 48 48"><path d="M5 5v37h38M10 37Q33 34 40 5M10 37l30-17" /><circle cx="30" cy="24" r="3" fill="white"/></svg><strong>Tissue biomechanics and mechanobiology</strong>I investigate how local variations in tissue structure and composition relate to mechanical behaviour in health and disease.</summary>
+<p>Soft tissues can stiffen as they deform. Two regions with similar stiffness at low compression may therefore respond quite differently as the load increases.</p>
+<p>In mouse liver, we found that clusters of lipid-rich hepatocytes had a relatively low initial Young’s modulus but a pronounced nonlinear response. I am interested in how these spatial variations relate to tissue organisation and how the local mechanical environment influences cell and tissue function.</p>
+</details>
+<details>
+<summary><svg viewBox="0 0 48 48"><path d="m3 26 21 10 21-10M3 33l21 10 21-10M17 13 3 19l21 10 21-10-14-6M24 3v17M16 3l8 17 8-17"/><ellipse cx="24" cy="20" rx="6" ry="2"/></svg><strong>Optical coherence elastography</strong>I develop compression-based OCE techniques to estimate the mechanical properties of tissues and biomaterials from local stress and strain.</summary>
+<p>My work focuses on quantitative micro-elastography (QME). I use phase-sensitive OCT to measure displacements induced by small increments of compression and estimate local strain. A compliant sensing layer provides an estimate of the stress at the sample surface.</p>
+<p>By acquiring measurements at multiple levels of compression, I can track how the local tangent modulus changes with deformation. Fitting a hyperelastic model to these measurements allows me to map the initial Young’s modulus and nonlinear elastic response separately.</p>
+</details>
+<details>
+<summary><svg viewBox="0 0 48 48"><path d="M3 8h42M10 8l14 16L38 8M24 2v37M3 29q10-8 20-2t22-2M3 36q10-8 20-2t22-2M3 43q10-8 20-2t22-2"/></svg><strong>Optical instrumentation and system development</strong>I design and characterise optical imaging systems that integrate interferometry, mechanical loading and phase-sensitive signal processing.</summary>
+<p>My work spans optical probe design, fibre optics, system miniaturisation and the integration of mechanical actuators and sensors. I also develop signal and image processing methods to extract quantitative measurements from these instruments.</p>
+<p>During my master’s research, I developed a handheld OCE probe for measuring cervical stiffness. This work explored how optical imaging and controlled compression could be combined in a compact instrument for potential use in assessing the risk of preterm birth.</p>
+</details>
+<details>
+<summary><svg viewBox="0 0 48 48"><path d="M4 6q20 12 40 0v36H4zM4 18q20 9 40 0M4 30q20 5 40 0M14 10q5 15 0 32M24 12v30M34 10q-5 15 0 32"/></svg><strong>Computational modelling and numerical methods</strong>I combine finite element modelling and experimental imaging to investigate tissue deformation and improve estimates of mechanical properties.</summary>
+<p>I use continuum mechanics and constitutive models to simulate how soft materials deform under load. These simulations allow me to vary geometry, friction and mechanical boundary conditions independently and assess how each affects an imaging measurement.</p>
+<p>One focus is integrating OCT measurements of sensing layer deformation into finite element models to estimate spatial variations in stress. I also use numerical optimisation to fit nonlinear material models to experimental data.</p>
+</details>
+<details>
+<summary><svg viewBox="0 0 48 48"><path d="M5 5h38M5 43h38M10 5v38M38 5v38M24 5v10M15 15h18M15 34h18M18 18h12q5 7 0 13H18q-5-6 0-13Z"/></svg><strong>Mechanical testing and material characterisation</strong>I develop testing instruments and methods to characterise the elastic, nonlinear elastic and viscoelastic behaviour of soft materials.</summary>
+<p>I use uniaxial compression to measure how stiffness varies with deformation. Stress relaxation and creep tests characterise how stress or strain evolves over time. My interests also include rheological characterisation of soft materials under shear.</p>
+<p>I fabricate tissue-mimicking phantoms with controlled optical and mechanical properties. These materials allow me to compare optical measurements with independent mechanical tests and investigate how well imaging methods resolve regions with different material properties.</p>
+</details>
+<details>
+<summary><svg viewBox="0 0 48 48"><circle cx="23" cy="24" r="18"/><circle cx="23" cy="24" r="10"/><path d="M23 1v13M23 34v13M1 24h12M33 24h13M19 24l3 3 6-7"/></svg><strong>Measurement science and validation</strong>I investigate how experimental conditions and modelling assumptions affect the accuracy and reproducibility of quantitative imaging.</summary>
+<p>In compression elastography, friction at the contact surfaces can restrict lateral expansion and alter the apparent stiffness of a sample. My research showed that friction can also reduce the mechanical contrast between neighbouring regions.</p>
+<p>Using silicone phantoms and independent compression tests, I investigated how lubricant viscosity, the stiffness of the sensing layer relative to the sample and the timing of measurements affect accuracy. These experiments informed the development of improved stress-sensing methods.</p>
+</details>
+<details>
+<summary><svg viewBox="0 0 48 48"><path d="M17 4h14v13h13v14H31v13H17V31H4V17h13zM9 24h9l4-5 4 10 4-5h9"/></svg><strong>Translational engineering</strong>I develop imaging technologies that address practical barriers to quantitative tissue assessment in clinical settings.</summary>
+<p>One challenge in quantitative micro-elastography was maintaining consistent lubrication between a separate stress sensor and the imaging window. I developed a stress-sensing layer integrated into the window, removing the need to lubricate that interface and improving measurement accuracy.</p>
+<p>We evaluated this approach in tissue-mimicking phantoms and excised breast tissue. A key application is assessing tumour margins during breast-conserving surgery, where both measurement reliability and ease of use are important.</p>
+</details>
 </div></section>
 <section id="publications"><div class="wrap block"><h2>Publications</h2>
 <div id="filters" aria-label="Filter publications" role="group"></div><div id="papers" aria-live="polite"></div>
