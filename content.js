@@ -19,7 +19,8 @@ const career = {
 "Invited talks":[["2026","Mapping the microscale mechanical properties of cancer, Harry Perkins Institute Cancer Seminar Series, Perth"],["2023","Friction in quantitative micro-elastography, European Conferences on Biomedical Optics, Munich"]],
 "Conference presentations":[
 ["2024","Shining light on disease. An integrated optical stress sensor for accurate estimation of micro-scale tissue elasticity in quantitative micro-elastography. KOALA, Melbourne."],
-["2024","An integrated optical stress sensor for accurate estimation of micro-scale tissue elasticity in quantitative micro-elastography. ASBTE WA Regional Showcase and Harry Perkins Institute Symposium, Perth."],
+["2024","An integrated optical stress sensor for accurate estimation of micro-scale tissue elasticity in quantitative micro-elastography. ASBTE WA Regional Showcase, Perth."],
+["2024","An integrated optical stress sensor for accurate estimation of micro-scale tissue elasticity in quantitative micro-elastography. Harry Perkins Institute of Medical Research Symposium, Perth."],
 ["2023","Development of quantitative micro-elastography for the characterisation of tissue mechanical properties. ASBTE WA Regional Showcase, Perth."],
 ["2021","Development of a handheld optical coherence elastography probe for cervical stiffness measurement. Harry Perkins Institute Symposium, Perth."],
 ["2020","Development of a quantitative optical coherence elastography probe for preterm birth prediction. ACPSEM WA Branch Annual Scientific Meeting."]],
